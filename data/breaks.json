@@ -1,0 +1,987 @@
+{
+  "breaks": [
+    {
+      "slug": "aktivrente",
+      "name": "Aktivrente: 2.000 € im Monat steuerfrei dazuverdienen",
+      "summary": "Wer nach der Regelaltersgrenze angestellt weiterarbeitet, zahlt auf bis zu 2.000 € Lohn im Monat keine Einkommensteuer. Seit 1. Januar 2026.",
+      "topic": "arbeit",
+      "kind": "Steuerfrei",
+      "value": { "type": "exempt", "amount": 24000, "on": "auf 24.000 € Lohn im Jahr" },
+      "deadline": null,
+      "for": ["rente", "beruf"],
+      "law": "§ 3 Nr. 21 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__3.html",
+      "source": "https://www.deutsche-rentenversicherung.de/SharedDocs/FAQ/aktivrente/aktivrente_liste.html",
+      "source_label": "Deutsche Rentenversicherung",
+      "where": "Läuft über die Lohnabrechnung. In der Steuererklärung erscheint der steuerfreie Teil auf der Lohnsteuerbescheinigung.",
+      "steps": [
+        { "t": "Regelaltersgrenze prüfen", "d": "Der Freibetrag gilt für Arbeit nach Erreichen der Regelaltersgrenze. Den Termin zeigt der Rentenbeginn-Rechner der Deutschen Rentenversicherung." },
+        { "t": "Sozialversicherungspflichtig angestellt sein", "d": "Es muss ein normales Arbeitsverhältnis sein, für das der Arbeitgeber Rentenversicherungsbeiträge zahlt. Ob Sie schon Rente beziehen, spielt keine Rolle." },
+        { "t": "Nichts beantragen", "d": "Der Arbeitgeber berücksichtigt den Freibetrag automatisch bei der Lohnsteuer. Prüfen Sie die erste Abrechnung nach der Regelaltersgrenze." }
+      ],
+      "watch": [
+        "Selbstständige, Freiberufler, Beamte und Minijobber bekommen die Aktivrente nicht.",
+        "Was in einem Monat unter 2.000 € bleibt, lässt sich nicht auf andere Monate übertragen.",
+        "Kranken- und Pflegeversicherungsbeiträge fallen weiter an. Die Rente selbst bleibt steuerpflichtig."
+      ]
+    },
+    {
+      "slug": "rentenfreibetrag",
+      "name": "Rentenfreibetrag: der steuerfreie Teil der Rente",
+      "summary": "Wer 2026 in Rente geht, versteuert 84 % der Rente. Die übrigen 16 % der ersten vollen Jahresrente bleiben ein Leben lang als fester Euro-Betrag steuerfrei.",
+      "topic": "rente",
+      "kind": "Gut zu wissen",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["rente"],
+      "law": "§ 22 Nr. 1 Satz 3 Buchst. a Doppelbuchst. aa EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__22.html",
+      "source": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/20260216-steueranteil-neurentner",
+      "source_label": "Deutsche Rentenversicherung",
+      "where": "Anlage R. Die Rentenversicherung meldet die Rente elektronisch ans Finanzamt.",
+      "steps": [
+        { "t": "Ihren Prozentsatz ermitteln", "d": "Er hängt vom Jahr des Rentenbeginns ab: 83,5 % bei Beginn 2025, 84 % bei Beginn 2026, 84,5 % bei Beginn 2027." },
+        { "t": "Den Freibetrag im Bescheid prüfen", "d": "Das Finanzamt legt den Freibetrag im Jahr nach dem ersten vollen Rentenjahr fest. Kontrollieren Sie ihn einmal im Steuerbescheid; er bleibt danach gleich." },
+        { "t": "Grundfreibetrag gegenrechnen", "d": "Liegt Ihr zu versteuerndes Einkommen unter 12.348 € (2026), fällt keine Einkommensteuer an." }
+      ],
+      "watch": [
+        "Jede Rentenerhöhung ist voll steuerpflichtig, weil der Freibetrag in Euro festgeschrieben ist.",
+        "Durch Erhöhungen können Rentner in die Pflicht zur Steuererklärung rutschen, auch wenn sie vorher keine abgeben mussten."
+      ],
+      "in_2027": "Wer 2027 in Rente geht, versteuert 84,5 %. Der Grundfreibetrag steigt auf 12.564 €."
+    },
+    {
+      "slug": "altersentlastungsbetrag",
+      "name": "Altersentlastungsbetrag ab 64",
+      "summary": "Ein Freibetrag auf Einkünfte neben Rente und Pension, etwa Lohn oder Mieteinnahmen. Wer 2026 zum ersten Mal Anspruch hat (Jahrgang 1961), bekommt 12,8 %, höchstens 608 €.",
+      "topic": "rente",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 608, "on": "für Jahrgang 1961" },
+      "deadline": null,
+      "for": ["rente", "beruf"],
+      "law": "§ 24a EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__24a.html",
+      "source": "https://www.haufe.de/id/beitrag/altersentlastungsbetrag-steuerbeguenstigung-fuer-altersei-1-bemessungsgrundlage-HI2546148.html",
+      "source_label": "Haufe",
+      "where": "Wird vom Finanzamt automatisch berücksichtigt, wenn Sie eine Steuererklärung abgeben. Beim Lohn zieht ihn der Arbeitgeber schon ab.",
+      "steps": [
+        { "t": "Alter prüfen", "d": "Sie müssen vor Beginn des Jahres 64 geworden sein. Für 2026 also vor dem 2. Januar 2026." },
+        { "t": "Begünstigte Einkünfte haben", "d": "Zählt: Arbeitslohn, Mieteinnahmen, Gewinne. Zählt nicht: gesetzliche Rente, Pensionen, Betriebsrenten aus Direktzusage." },
+        { "t": "Ihren Satz kennen", "d": "Der Prozentsatz und der Höchstbetrag aus Ihrem ersten Jahr gelten für immer. Ältere Jahrgänge haben höhere Werte, bis zu 40 % und 1.900 €." }
+      ],
+      "watch": [
+        "Kapitalerträge mit Abgeltungsteuer zählen nicht mit.",
+        "Bei Ehepaaren bekommt jeder den Betrag nur für die eigenen Einkünfte."
+      ]
+    },
+    {
+      "slug": "kranken-und-pflegeversicherung-im-ruhestand",
+      "name": "Kranken- und Pflegeversicherung voll absetzen",
+      "summary": "Die Beiträge zur Basis-Kranken- und Pflegeversicherung mindern das zu versteuernde Einkommen voll, ohne Obergrenze. Bei Rentnern meldet die Rentenversicherung sie meist schon ans Finanzamt.",
+      "topic": "rente",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["rente", "beruf"],
+      "law": "§ 10 Abs. 1 Nr. 3 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__10.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__10.html",
+      "source_label": "EStG",
+      "where": "Anlage Vorsorgeaufwand.",
+      "steps": [
+        { "t": "Rentenbezugsmitteilung prüfen", "d": "Die Rentenversicherung meldet Ihre Beiträge zur Kranken- und Pflegeversicherung. Vergleichen Sie die Zahl im Steuerbescheid mit Ihrer Rentenanpassungsmitteilung." },
+        { "t": "Eigene Zahlungen ergänzen", "d": "Beiträge aus Betriebsrenten, freiwilligen Versicherungen oder privaten Verträgen, die nicht über die Rente laufen, tragen Sie selbst ein." },
+        { "t": "Zusatzbeiträge nicht vergessen", "d": "Auch der Zusatzbeitrag der Krankenkasse zählt zur Basisabsicherung." }
+      ],
+      "watch": [
+        "Wahlleistungen wie Chefarzt oder Einzelzimmer zählen nur zu den sonstigen Vorsorgeaufwendungen, die meist schon ausgeschöpft sind.",
+        "Beitragsrückerstattungen der Krankenkasse mindern den Abzug."
+      ]
+    },
+    {
+      "slug": "steuererklaerung-2022-nachholen",
+      "name": "Steuererklärung für 2022 bis 31. Dezember nachholen",
+      "summary": "Wer nicht zur Abgabe verpflichtet ist, kann eine Steuererklärung vier Jahre lang freiwillig abgeben. Für 2022 endet die Frist am 31. Dezember 2026.",
+      "topic": "fristen",
+      "kind": "Frist",
+      "value": { "type": "none" },
+      "deadline": "2026-12-31",
+      "for": ["beruf", "rente"],
+      "law": "§ 46 Abs. 2 Nr. 8 EStG, § 169 AO",
+      "law_url": "https://www.gesetze-im-internet.de/ao_1977/__169.html",
+      "source": "https://www.gesetze-im-internet.de/ao_1977/__169.html",
+      "source_label": "Abgabenordnung",
+      "where": "Über ELSTER oder Steuersoftware, Formulare für das Jahr 2022.",
+      "steps": [
+        { "t": "Prüfen, ob es sich lohnt", "d": "Typische Fälle: Lohnsteuer wurde abgezogen und Sie hatten Werbungskosten, Krankheitskosten, Handwerkerrechnungen oder Spenden. Oder auf Zinsen wurde Abgeltungsteuer einbehalten, obwohl Ihr Steuersatz niedriger ist." },
+        { "t": "Unterlagen für 2022 sammeln", "d": "Lohnsteuerbescheinigung 2022, Rentenbezugsmitteilung, Belege und Kontoauszüge aus 2022." },
+        { "t": "Bis 31. Dezember 2026 einreichen", "d": "Maßgeblich ist der Eingang beim Finanzamt. Über ELSTER geht das bis Mitternacht." }
+      ],
+      "watch": [
+        "Ergibt die Erklärung eine Nachzahlung, können Sie den Antrag innerhalb eines Monats nach dem Bescheid per Einspruch zurücknehmen.",
+        "Wer zur Abgabe verpflichtet war, hat andere Fristen. Dann drohen Verspätungszuschläge."
+      ]
+    },
+    {
+      "slug": "ruerup-rente",
+      "name": "Rürup-Rente (Basisrente) absetzen",
+      "summary": "Beiträge zur Altersvorsorge sind bis 30.826 € im Jahr voll absetzbar, für Ehepaare bis 61.652 €. Darin stecken auch die gesetzlichen Rentenbeiträge.",
+      "topic": "vorsorge",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 30826, "on": "auf 30.826 € Vorsorgebeiträge" },
+      "deadline": "2026-12-31",
+      "for": ["beruf"],
+      "law": "§ 10 Abs. 1 Nr. 2 Buchst. b, Abs. 3 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__10.html",
+      "source": "https://www.haufe.de/id/beitrag/renten-136-ruerup-renten-HI9393184.html",
+      "source_label": "Haufe",
+      "where": "Anlage Vorsorgeaufwand.",
+      "steps": [
+        { "t": "Freien Rahmen berechnen", "d": "Von 30.826 € ziehen Angestellte die Arbeitnehmer- und Arbeitgeberbeiträge zur gesetzlichen Rentenversicherung ab. Was übrig bleibt, passt in eine Rürup-Rente." },
+        { "t": "Bis 31. Dezember einzahlen", "d": "Es zählt das Jahr, in dem das Geld abfließt. Einmalzahlungen sind möglich." },
+        { "t": "Mit dem Alter rechnen", "d": "Die Rente wird später zum Teil versteuert. Je näher der Rentenbeginn, desto wichtiger ist der Vergleich zwischen Steuersatz heute und im Ruhestand." }
+      ],
+      "watch": [
+        "Eine Rürup-Rente lässt sich nicht kündigen, beleihen oder vererben (außer an Ehepartner über eine Hinterbliebenenabsicherung).",
+        "Kosten der Verträge unterscheiden sich stark. Vergleichen Sie die Effektivkosten."
+      ],
+      "in_2027": "2027 steigt der Höchstbetrag auf 32.308 €, für Ehepaare 64.616 €."
+    },
+    {
+      "slug": "rentenabschlaege-ausgleichen",
+      "name": "Rentenabschläge ab 50 freikaufen",
+      "summary": "Ab 50 können Sie Abschläge für einen früheren Rentenbeginn mit Sonderzahlungen an die Rentenversicherung ausgleichen. Die Zahlungen sind wie Rürup-Beiträge absetzbar.",
+      "topic": "vorsorge",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "none" },
+      "deadline": "2026-12-31",
+      "for": ["beruf"],
+      "law": "§ 187a SGB VI, § 10 Abs. 1 Nr. 2 Buchst. a EStG",
+      "law_url": "https://www.gesetze-im-internet.de/sgb_6/__187a.html",
+      "source": "https://www.gesetze-im-internet.de/sgb_6/__187a.html",
+      "source_label": "SGB VI",
+      "where": "Anlage Vorsorgeaufwand, zusammen mit den übrigen Rentenbeiträgen.",
+      "steps": [
+        { "t": "Besondere Rentenauskunft anfordern", "d": "Bei der Deutschen Rentenversicherung erfahren Sie, wie viel der Ausgleich für Ihren gewünschten Rentenbeginn kostet." },
+        { "t": "Auf mehrere Jahre verteilen", "d": "Sie dürfen in Teilbeträgen zahlen. So bleibt jede Zahlung im Höchstbetrag von 30.826 € und wird voll abgezogen." },
+        { "t": "Bis 31. Dezember überweisen", "d": "Für den Abzug in 2026 muss die Zahlung in 2026 abfließen." }
+      ],
+      "watch": [
+        "Gehen Sie am Ende doch nicht früher in Rente, erhöht das Geld Ihre Rente. Zurück gibt es nichts.",
+        "Der Höchstbetrag gilt für alle Altersvorsorgebeiträge zusammen."
+      ]
+    },
+    {
+      "slug": "betriebsrente-entgeltumwandlung",
+      "name": "Betriebsrente: bis 8.112 € Lohn steuerfrei umwandeln",
+      "summary": "Bis 8 % der Beitragsbemessungsgrenze, 2026 also 8.112 €, können steuerfrei in eine Direktversicherung, Pensionskasse oder einen Pensionsfonds fließen. 4.056 € davon sind auch frei von Sozialabgaben.",
+      "topic": "vorsorge",
+      "kind": "Steuerfrei",
+      "value": { "type": "exempt", "amount": 8112, "on": "auf 8.112 € Lohn" },
+      "deadline": "2026-12-31",
+      "for": ["beruf"],
+      "law": "§ 3 Nr. 63 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__3.html",
+      "source": "https://www.haufe.de/id/beitrag/steuerliche-foerderung-der-betrieblichen-altersversorgung-321-steuerfreie-obergrenze-HI2335631.html",
+      "source_label": "Haufe",
+      "where": "Läuft über die Gehaltsabrechnung, nichts in der Steuererklärung.",
+      "steps": [
+        { "t": "Beim Arbeitgeber nachfragen", "d": "Jeder Arbeitnehmer hat einen Anspruch auf Entgeltumwandlung. Fragen Sie, welcher Vertrag angeboten wird und ob der Arbeitgeber etwas dazugibt." },
+        { "t": "Betrag festlegen", "d": "Auch eine Einmalzahlung aus Weihnachts- oder Urlaubsgeld ist möglich, wenn der Vertrag das zulässt." },
+        { "t": "Vor der letzten Abrechnung handeln", "d": "Für 2026 zählt nur, was über eine Abrechnung des Jahres 2026 läuft." }
+      ],
+      "watch": [
+        "Die spätere Betriebsrente ist voll steuerpflichtig, und meist fallen Kranken- und Pflegeversicherungsbeiträge an.",
+        "Wer kurz vor der Rente steht, sollte die Kosten des Vertrags und die Laufzeit genau prüfen."
+      ]
+    },
+    {
+      "slug": "riester-zulage-2024",
+      "name": "Riester-Zulage für 2024 bis 31. Dezember beantragen",
+      "summary": "Die Zulage für ein Jahr muss innerhalb von zwei Jahren beantragt werden. Für 2024 endet die Frist am 31. Dezember 2026. Die Grundzulage beträgt 175 €.",
+      "topic": "fristen",
+      "kind": "Frist",
+      "value": { "type": "grant", "amount": 175, "on": "Grundzulage je Person" },
+      "deadline": "2026-12-31",
+      "for": ["beruf"],
+      "law": "§ 89 Abs. 1 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__89.html",
+      "source": "https://riester.deutsche-rentenversicherung.de/DE/Aktuelles/Aktuelles_node.html",
+      "source_label": "Zentrale Zulagenstelle (ZfA)",
+      "where": "Beim Anbieter Ihres Riester-Vertrags, nicht beim Finanzamt.",
+      "steps": [
+        { "t": "Dauerzulagenantrag prüfen", "d": "Haben Sie Ihrem Anbieter einen Dauerzulagenantrag erteilt, beantragt er jedes Jahr automatisch. Fragen Sie nach, ob das für Sie gilt." },
+        { "t": "Sonst Antrag stellen", "d": "Den Antrag für 2024 stellen Sie beim Anbieter. Er muss bis 31. Dezember 2026 dort eingehen." },
+        { "t": "Änderungen melden", "d": "Neues Gehalt, Kinder oder Wechsel zur Rente melden Sie dem Anbieter, sonst kann Zulage zurückgefordert werden." }
+      ],
+      "watch": [
+        "Ab 2027 gilt die Reform der privaten Altersvorsorge mit dem Altersvorsorgedepot. Neue Riester-Verträge gibt es nur noch bis 31. Dezember 2026; bestehende laufen weiter.",
+        "Die volle Zulage gibt es nur bei einem Eigenbeitrag von 4 % des Vorjahreseinkommens, abzüglich der Zulagen."
+      ]
+    },
+    {
+      "slug": "abfindung-fuenftelregelung",
+      "name": "Abfindung: Fünftelregelung in der Steuererklärung beantragen",
+      "summary": "Eine Abfindung wird so besteuert, als wäre sie über fünf Jahre verteilt. Seit 2025 rechnet der Arbeitgeber das nicht mehr ein; Sie bekommen den Vorteil nur über die Steuererklärung.",
+      "topic": "arbeit",
+      "kind": "Niedrigerer Steuersatz",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["beruf"],
+      "law": "§ 34 Abs. 1, § 24 Nr. 1 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__34.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__34.html",
+      "source_label": "EStG",
+      "where": "Anlage N, Angaben zu ermäßigt besteuertem Arbeitslohn.",
+      "steps": [
+        { "t": "Zusammenballung prüfen", "d": "Die Abfindung muss in einem Jahr gezahlt werden und Sie müssen dadurch mehr bekommen, als Sie bei normalem Weiterarbeiten erhalten hätten." },
+        { "t": "Auszahlungsjahr wählen", "d": "Wenn möglich, die Auszahlung in ein Jahr mit geringem übrigen Einkommen legen, etwa das erste Jahr ohne Gehalt." },
+        { "t": "Steuererklärung abgeben", "d": "Erst hier wird die Fünftelregelung angewendet und zu viel gezahlte Lohnsteuer erstattet." }
+      ],
+      "watch": [
+        "Teilzahlungen über zwei Jahre gefährden die Fünftelregelung.",
+        "Bei sehr hohem übrigen Einkommen bringt die Regelung wenig."
+      ]
+    },
+    {
+      "slug": "altersteilzeit-aufstockung",
+      "name": "Altersteilzeit: Aufstockungsbetrag steuerfrei",
+      "summary": "Was der Arbeitgeber in der Altersteilzeit zum Gehalt aufstockt, ist steuerfrei. Es erhöht aber den Steuersatz auf das übrige Einkommen.",
+      "topic": "arbeit",
+      "kind": "Steuerfrei",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["beruf"],
+      "law": "§ 3 Nr. 28, § 32b EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__3.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__3.html",
+      "source_label": "EStG",
+      "where": "Steht auf der Lohnsteuerbescheinigung und wird in Anlage N übernommen.",
+      "steps": [
+        { "t": "Vereinbarung prüfen", "d": "Die Aufstockung muss nach dem Altersteilzeitgesetz oder einem vergleichbaren Tarifvertrag gezahlt werden." },
+        { "t": "Rücklage für Nachzahlung bilden", "d": "Wegen des Progressionsvorbehalts kommt oft eine Nachzahlung. Sie sind dann verpflichtet, eine Steuererklärung abzugeben." }
+      ],
+      "watch": [
+        "Ab 410 € steuerfreier Lohnersatzleistungen im Jahr besteht Pflicht zur Steuererklärung."
+      ]
+    },
+    {
+      "slug": "homeoffice-pauschale",
+      "name": "Homeoffice-Pauschale: 6 € pro Tag",
+      "summary": "Für jeden Tag, an dem Sie überwiegend zu Hause arbeiten, gibt es 6 €, höchstens 1.260 € im Jahr (210 Tage). Sie zählt zu den Werbungskosten.",
+      "topic": "arbeit",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 1260, "on": "auf 1.260 € Werbungskosten" },
+      "deadline": null,
+      "for": ["beruf"],
+      "law": "§ 4 Abs. 5 Satz 1 Nr. 6c, § 9 Abs. 5 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__4.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__4.html",
+      "source_label": "EStG",
+      "where": "Anlage N, Werbungskosten.",
+      "steps": [
+        { "t": "Homeoffice-Tage zählen", "d": "Ein Kalender reicht. Es zählt jeder Tag, an dem Sie überwiegend zu Hause gearbeitet haben." },
+        { "t": "Mit anderen Werbungskosten zusammenrechnen", "d": "Erst was über dem Arbeitnehmer-Pauschbetrag von 1.230 € liegt, senkt die Steuer zusätzlich. Zählen Sie Arbeitsweg, Arbeitsmittel und Fortbildung dazu." }
+      ],
+      "watch": [
+        "Fahren Sie am selben Tag auch zur Arbeitsstätte, gibt es die Tagespauschale nur, wenn Ihnen dort für diese Arbeit kein Arbeitsplatz zur Verfügung steht.",
+        "Ein echtes Arbeitszimmer als Mittelpunkt der Arbeit ersetzt die Pauschale."
+      ]
+    },
+    {
+      "slug": "pendlerpauschale",
+      "name": "Pendlerpauschale: 38 Cent ab dem ersten Kilometer",
+      "summary": "Seit 2026 gibt es für jeden Kilometer des einfachen Arbeitswegs 38 Cent, nicht erst ab Kilometer 21. Bei 20 km und 220 Tagen sind das 1.672 €.",
+      "topic": "arbeit",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 1672, "on": "bei 20 km Arbeitsweg an 220 Tagen" },
+      "deadline": null,
+      "for": ["beruf"],
+      "law": "§ 9 Abs. 1 Satz 3 Nr. 4 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__9.html",
+      "source": "https://kpmg.com/de/de/themen/corporate-governance-und-compliance/kpmg-steuertipps/pendeln-ab-2026-was-sich-bei-der-entfernungspauschale-aendert.html",
+      "source_label": "KPMG",
+      "where": "Anlage N, Wege zwischen Wohnung und erster Tätigkeitsstätte.",
+      "steps": [
+        { "t": "Kürzeste Straßenverbindung messen", "d": "Es zählt die einfache Entfernung, nicht Hin- und Rückweg. Eine längere Strecke geht, wenn sie offensichtlich verkehrsgünstiger ist." },
+        { "t": "Tage im Büro zählen", "d": "Urlaub, Krankheit und Homeoffice-Tage abziehen." },
+        { "t": "Werbungskosten zusammenrechnen", "d": "Der Abzug bringt nur etwas, soweit alle Werbungskosten zusammen über 1.230 € liegen." }
+      ],
+      "watch": [
+        "Ab 4.500 € im Jahr müssen Sie nachweisen, dass Sie mit dem eigenen Auto gefahren sind.",
+        "Menschen mit GdB ab 70, oder ab 50 mit Merkzeichen G, können stattdessen die tatsächlichen Kosten ansetzen."
+      ]
+    },
+    {
+      "slug": "pflege-pauschbetrag",
+      "name": "Pflege-Pauschbetrag für pflegende Angehörige",
+      "summary": "Wer einen Angehörigen unentgeltlich zu Hause pflegt, setzt ohne Belege 600 € (Pflegegrad 2), 1.100 € (Pflegegrad 3) oder 1.800 € (Pflegegrad 4 und 5) ab.",
+      "topic": "pflege",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 1800, "on": "bei Pflegegrad 4 oder 5" },
+      "deadline": null,
+      "for": ["pflege"],
+      "law": "§ 33b Abs. 6 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__33b.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__33b.html",
+      "source_label": "EStG",
+      "where": "Anlage Außergewöhnliche Belastungen, Pflege-Pauschbetrag.",
+      "steps": [
+        { "t": "Pflegegrad nachweisen", "d": "Den Bescheid der Pflegekasse aufbewahren. Ab Pflegegrad 2 gibt es den Pauschbetrag." },
+        { "t": "Persönlich pflegen", "d": "Die Pflege muss in Ihrer oder in der Wohnung der gepflegten Person stattfinden, in der EU oder im EWR. Ein Pflegedienst darf zusätzlich helfen." },
+        { "t": "Bei mehreren Pflegenden teilen", "d": "Pflegen zwei Geschwister gemeinsam, wird der Betrag aufgeteilt." }
+      ],
+      "watch": [
+        "Bekommen Sie das Pflegegeld zur freien Verfügung, entfällt der Pauschbetrag in der Regel. Verwenden Sie es nachweislich für die gepflegte Person, bleibt er erhalten.",
+        "Pflegen Sie zwei Personen, gibt es den Pauschbetrag zweimal."
+      ]
+    },
+    {
+      "slug": "unterhalt-fuer-angehoerige",
+      "name": "Unterhalt für Eltern oder erwachsene Kinder absetzen",
+      "summary": "Unterstützen Sie einen bedürftigen Angehörigen, etwa einen Elternteil, sind bis 12.348 € im Jahr absetzbar, plus übernommene Kranken- und Pflegeversicherung.",
+      "topic": "pflege",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 12348, "on": "auf 12.348 € Unterhalt" },
+      "deadline": null,
+      "for": ["pflege"],
+      "law": "§ 33a Abs. 1 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__33a.html",
+      "source": "https://www.haufe.de/id/beitrag/unterhaltunterstuetzung-an-personen-im-inland-HI2334943.html",
+      "source_label": "Haufe",
+      "where": "Anlage Unterhalt, für jede unterstützte Person eine eigene.",
+      "steps": [
+        { "t": "Bedürftigkeit prüfen", "d": "Die Person darf kaum eigenes Vermögen haben, die Grenze liegt bei 15.500 €. Ein selbst bewohntes, angemessenes Haus zählt nicht." },
+        { "t": "Eigene Einkünfte gegenrechnen", "d": "Einkünfte und Bezüge der unterstützten Person über 624 € im Jahr mindern den Höchstbetrag. Dazu zählt auch der steuerfreie Teil der Rente." },
+        { "t": "Per Überweisung zahlen", "d": "Überweisungen sind der sicherste Nachweis. Heimkosten, die Sie direkt bezahlen, zählen auch." }
+      ],
+      "watch": [
+        "Für Kinder, für die noch Kindergeld fließt, geht das nicht.",
+        "Wer einen Teil der Heimkosten für die Eltern zahlt, prüft besser auch § 33 EStG; manchmal ist der Abzug dort höher."
+      ],
+      "in_2027": "2027 steigt der Höchstbetrag auf 12.564 €."
+    },
+    {
+      "slug": "pflegegeld-steuerfrei",
+      "name": "Weitergegebenes Pflegegeld bleibt steuerfrei",
+      "summary": "Gibt die gepflegte Person ihr Pflegegeld an Sie als pflegenden Angehörigen weiter, müssen Sie es nicht versteuern.",
+      "topic": "pflege",
+      "kind": "Steuerfrei",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["pflege"],
+      "law": "§ 3 Nr. 36 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__3.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__3.html",
+      "source_label": "EStG",
+      "where": "Nicht in die Steuererklärung eintragen.",
+      "steps": [
+        { "t": "Pflege durch Angehörige", "d": "Steuerfrei ist das Geld für Angehörige und andere, die aus sittlicher Pflicht pflegen, nicht für einen Pflegedienst." },
+        { "t": "Mit dem Pflege-Pauschbetrag abwägen", "d": "Wer das Geld behält, verliert meist den Pflege-Pauschbetrag. Rechnen Sie, was mehr bringt." }
+      ],
+      "watch": [
+        "Wer gegen Bezahlung pflegt, über das Pflegegeld hinaus, kann steuerpflichtige Einkünfte haben."
+      ]
+    },
+    {
+      "slug": "pflegeheim-kosten",
+      "name": "Kosten fürs Pflegeheim absetzen",
+      "summary": "Eigene Kosten für ein Pflegeheim sind außergewöhnliche Belastungen, abzüglich einer Haushaltsersparnis. Der Pflege- und Betreuungsanteil kann stattdessen 20 % Steuerermäßigung bringen.",
+      "topic": "pflege",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["pflege", "rente", "behinderung"],
+      "law": "§ 33, § 35a Abs. 2 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__33.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__33.html",
+      "source_label": "EStG",
+      "where": "Anlage Außergewöhnliche Belastungen oder Anlage Haushaltsnahe Aufwendungen.",
+      "steps": [
+        { "t": "Heimrechnung aufschlüsseln lassen", "d": "Bitten Sie das Heim um eine Aufteilung in Pflege, Unterkunft und Verpflegung sowie um eine Bescheinigung nach § 35a." },
+        { "t": "Leistungen der Pflegekasse abziehen", "d": "Abziehbar ist nur, was Sie selbst tragen." },
+        { "t": "Haushaltsersparnis gegenrechnen", "d": "Wird die eigene Wohnung aufgelöst, zieht das Finanzamt eine Haushaltsersparnis in Höhe des Unterhaltshöchstbetrags ab (2026: 12.348 €)." }
+      ],
+      "watch": [
+        "Dieselben Kosten zählen nur einmal: entweder als außergewöhnliche Belastung oder bei § 35a.",
+        "Ein Teil wird als zumutbare Belastung abgezogen, je nach Einkommen und Familienstand 1 bis 7 %."
+      ]
+    },
+    {
+      "slug": "treppenlift-und-umbau",
+      "name": "Treppenlift und Badumbau: Zuschuss plus Steuer",
+      "summary": "Die Pflegekasse zahlt ab Pflegegrad 1 bis 4.180 € je Umbau. Den Rest können Sie als Krankheitskosten oder als Handwerkerleistung absetzen.",
+      "topic": "haus",
+      "kind": "Zuschuss und Abzug",
+      "value": { "type": "grant", "amount": 4180, "on": "Zuschuss der Pflegekasse je Maßnahme" },
+      "deadline": null,
+      "for": ["pflege", "behinderung", "eigentum"],
+      "law": "§ 40 Abs. 4 SGB XI, § 33, § 35a Abs. 3 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/sgb_11/__40.html",
+      "source": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99106013080001",
+      "source_label": "Verwaltungsportal des Bundes",
+      "where": "Anlage Außergewöhnliche Belastungen oder Anlage Haushaltsnahe Aufwendungen.",
+      "steps": [
+        { "t": "Zuschuss vor dem Umbau beantragen", "d": "Stellen Sie den Antrag bei der Pflegekasse, bevor der Auftrag vergeben wird, mit Kostenvoranschlag." },
+        { "t": "Medizinische Notwendigkeit belegen", "d": "Eine ärztliche Bescheinigung hilft, den Eigenanteil als außergewöhnliche Belastung abzusetzen." },
+        { "t": "Ohne Zuschuss: 20 % der Arbeitskosten", "d": "Ohne medizinische Notwendigkeit bleibt die Handwerkerermäßigung: 20 % des Lohnanteils der Rechnung, bis 1.200 € im Jahr. Zahlen Sie per Überweisung." }
+      ],
+      "watch": [
+        "Den Zuschuss ziehen Sie von den Kosten ab, bevor Sie den Rest absetzen.",
+        "§ 35a schließt Maßnahmen aus, für die steuerfreie Zuschüsse genutzt werden. Mit dem Zuschuss der Pflegekasse ist der Weg über die außergewöhnlichen Belastungen der sicherere.",
+        "Dieselben Kosten zählen nur einmal, entweder nach § 33 oder nach § 35a."
+      ]
+    },
+    {
+      "slug": "behinderten-pauschbetrag",
+      "name": "Behinderten-Pauschbetrag",
+      "summary": "Ab einem Grad der Behinderung von 20 gibt es ohne Belege 384 € bis 2.840 € im Jahr, mit Merkzeichen H, Bl oder TBl 7.400 €.",
+      "topic": "gesundheit",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 7400, "on": "mit Merkzeichen H, Bl oder TBl" },
+      "deadline": null,
+      "for": ["behinderung", "rente"],
+      "law": "§ 33b Abs. 1 bis 3 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__33b.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__33b.html",
+      "source_label": "EStG",
+      "where": "Anlage Außergewöhnliche Belastungen.",
+      "steps": [
+        { "t": "GdB feststellen lassen", "d": "Beim Versorgungsamt beantragen. Viele ältere Menschen haben Anspruch, ohne es zu wissen." },
+        { "t": "Ihren Betrag ablesen", "d": "GdB 20: 384 €, 30: 620 €, 40: 860 €, 50: 1.140 €, 60: 1.440 €, 70: 1.780 €, 80: 2.120 €, 90: 2.460 €, 100: 2.840 €." },
+        { "t": "Rückwirkend prüfen", "d": "Gilt der GdB rückwirkend, können ältere Steuerbescheide geändert werden." }
+      ],
+      "watch": [
+        "Eltern können den Pauschbetrag eines Kindes übernehmen, für das sie Kindergeld bekommen.",
+        "Wer höhere Kosten hat, kann statt des Pauschbetrags die tatsächlichen Kosten absetzen."
+      ]
+    },
+    {
+      "slug": "fahrtkosten-bei-behinderung",
+      "name": "Fahrtkosten-Pauschale bei Behinderung",
+      "summary": "900 € im Jahr bei GdB ab 80, oder ab 70 mit Merkzeichen G. 4.500 € mit Merkzeichen aG, Bl, TBl oder H. Für private Fahrten, ohne Fahrtenbuch.",
+      "topic": "gesundheit",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "deduction", "amount": 4500, "on": "mit Merkzeichen aG, Bl, TBl oder H" },
+      "deadline": null,
+      "for": ["behinderung"],
+      "law": "§ 33 Abs. 2a EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__33.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__33.html",
+      "source_label": "EStG",
+      "where": "Anlage Außergewöhnliche Belastungen.",
+      "steps": [
+        { "t": "Schwerbehindertenausweis bereithalten", "d": "GdB und Merkzeichen müssen festgestellt sein." },
+        { "t": "Pauschale eintragen", "d": "Weitere private Fahrtkosten lassen sich daneben nicht absetzen." }
+      ],
+      "watch": [
+        "Die Pauschale zählt zu den außergewöhnlichen Belastungen. Die zumutbare Belastung wird abgezogen."
+      ]
+    },
+    {
+      "slug": "krankheitskosten",
+      "name": "Krankheitskosten: Brille, Zahnersatz, Zuzahlungen",
+      "summary": "Was Sie für Gesundheit selbst zahlen, ist als außergewöhnliche Belastung absetzbar, soweit es über einer zumutbaren Grenze liegt. Zahnersatz in einem Jahr kann die Grenze schnell übersteigen.",
+      "topic": "gesundheit",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "none" },
+      "deadline": "2026-12-31",
+      "for": ["behinderung", "rente", "beruf"],
+      "law": "§ 33 EStG, § 64 EStDV",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__33.html",
+      "source": "https://www.gesetze-im-internet.de/estdv_1955/__64.html",
+      "source_label": "EStDV",
+      "where": "Anlage Außergewöhnliche Belastungen.",
+      "steps": [
+        { "t": "Alle Belege eines Jahres sammeln", "d": "Zuzahlungen in der Apotheke, Brillen, Hörgeräte, Zahnersatz, Fahrten zum Arzt, Physiotherapie." },
+        { "t": "Verordnung aufheben", "d": "Für Medikamente und Hilfsmittel brauchen Sie eine ärztliche Verordnung. Für Kur und manche Behandlungen vorher ein amtsärztliches Gutachten." },
+        { "t": "Zahlungen bündeln", "d": "Die zumutbare Belastung gilt je Jahr. Eine große Rechnung noch bis 31. Dezember zu bezahlen, kann sich lohnen, wenn dieses Jahr schon viel zusammenkommt." }
+      ],
+      "watch": [
+        "Erstattungen der Krankenkasse und Beihilfe abziehen.",
+        "Die zumutbare Belastung liegt je nach Einkommen und Familienstand bei 1 bis 7 % der Einkünfte, gestaffelt berechnet."
+      ]
+    },
+    {
+      "slug": "krankenversicherung-vorauszahlen",
+      "name": "Private Krankenversicherung bis 2,5 Jahre vorauszahlen",
+      "summary": "Privat oder freiwillig Versicherte können Basisbeiträge bis zum 2,5-Fachen des Jahresbeitrags im Voraus zahlen. In den Folgejahren werden dann andere Versicherungen absetzbar.",
+      "topic": "gesundheit",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "none" },
+      "deadline": "2026-12-31",
+      "for": ["beruf", "rente"],
+      "law": "§ 10 Abs. 1 Nr. 3 Satz 4 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__10.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__10.html",
+      "source_label": "EStG",
+      "where": "Anlage Vorsorgeaufwand.",
+      "steps": [
+        { "t": "Mit der Versicherung sprechen", "d": "Nicht jede Versicherung nimmt Vorauszahlungen an. Fragen Sie nach einer Bescheinigung über den Basisanteil." },
+        { "t": "Bis 31. Dezember zahlen", "d": "Die Vorauszahlung zählt im Jahr der Zahlung." },
+        { "t": "Folgejahre nutzen", "d": "In den vorausbezahlten Jahren fallen keine Basisbeiträge an, also passen Haftpflicht, Unfall- oder Berufsunfähigkeitsversicherung in den Höchstbetrag von 1.900 € bzw. 2.800 €." }
+      ],
+      "watch": [
+        "Beim Wechsel der Versicherung oder Tod kann es Rückerstattungen geben, die den Abzug korrigieren.",
+        "Lohnt sich vor allem, wenn sonstige Versicherungen im Jahr mehrere hundert Euro kosten."
+      ]
+    },
+    {
+      "slug": "haushaltsnahe-dienstleistungen",
+      "name": "Haushaltshilfe, Gärtner, Pflegedienst: 20 % von der Steuer",
+      "summary": "20 % der Kosten für Dienstleistungen im Haushalt gehen direkt von der Steuer ab, bis 4.000 € im Jahr. Dazu zählen Reinigung, Gartenpflege, Winterdienst und Pflege zu Hause.",
+      "topic": "haushalt",
+      "kind": "Direkt von der Steuer",
+      "value": { "type": "credit", "amount": 4000, "on": "auf 20.000 € Kosten" },
+      "deadline": "2026-12-31",
+      "for": ["rente", "beruf", "pflege", "eigentum"],
+      "law": "§ 35a Abs. 2 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "source_label": "EStG",
+      "where": "Anlage Haushaltsnahe Aufwendungen.",
+      "steps": [
+        { "t": "Rechnung verlangen", "d": "Die Rechnung muss Arbeit, Fahrt und Material getrennt ausweisen, soweit möglich." },
+        { "t": "Überweisen, nie bar", "d": "Barzahlungen erkennt das Finanzamt nicht an." },
+        { "t": "Nebenkostenabrechnung auswerten", "d": "Auch Mieter und Wohnungseigentümer können Hausmeister, Treppenhausreinigung und Gartenpflege aus der Abrechnung ansetzen." },
+        { "t": "Im Pflegeheim oder betreuten Wohnen", "d": "Reinigung, Pflege und ein Notrufsystem im betreuten Wohnen zählen ebenfalls." }
+      ],
+      "watch": [
+        "Es zählt das Jahr der Zahlung. Für 2026 also bis 31. Dezember überweisen.",
+        "Was schon als außergewöhnliche Belastung zählt, nicht noch einmal ansetzen."
+      ]
+    },
+    {
+      "slug": "handwerkerleistungen",
+      "name": "Handwerker: 20 % der Arbeitskosten von der Steuer",
+      "summary": "Für Reparaturen, Wartung und Modernisierung in Haus oder Wohnung gehen 20 % der Arbeits- und Fahrtkosten von der Steuer ab, bis 1.200 € im Jahr.",
+      "topic": "haushalt",
+      "kind": "Direkt von der Steuer",
+      "value": { "type": "credit", "amount": 1200, "on": "auf 6.000 € Arbeitskosten" },
+      "deadline": "2026-12-31",
+      "for": ["eigentum", "rente", "beruf"],
+      "law": "§ 35a Abs. 3 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "source_label": "EStG",
+      "where": "Anlage Haushaltsnahe Aufwendungen.",
+      "steps": [
+        { "t": "Arbeitskosten getrennt ausweisen lassen", "d": "Nur Lohn, Maschinen- und Fahrtkosten zählen, nicht das Material." },
+        { "t": "Rechnungen verteilen", "d": "Ist der Höchstbetrag für 2026 erreicht, die nächste Rechnung erst im Januar bezahlen." },
+        { "t": "Kleine Aufträge nicht vergessen", "d": "Schornsteinfeger, Heizungswartung, Rohrreinigung, Gerätereparatur in der Wohnung." }
+      ],
+      "watch": [
+        "Öffentlich geförderte Maßnahmen, etwa mit KfW-Zuschuss, sind ausgeschlossen.",
+        "Neubau-Arbeiten zählen nicht, nur Arbeiten an einem bestehenden Haushalt."
+      ]
+    },
+    {
+      "slug": "minijob-im-haushalt",
+      "name": "Minijob im Privathaushalt: 20 % von der Steuer",
+      "summary": "Wer eine Haushaltshilfe über die Minijob-Zentrale anmeldet, bekommt 20 % der Kosten von der Steuer zurück, bis 510 € im Jahr.",
+      "topic": "haushalt",
+      "kind": "Direkt von der Steuer",
+      "value": { "type": "credit", "amount": 510, "on": "auf 2.550 € Kosten" },
+      "deadline": null,
+      "for": ["rente", "pflege"],
+      "law": "§ 35a Abs. 1 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__35a.html",
+      "source_label": "EStG",
+      "where": "Anlage Haushaltsnahe Aufwendungen.",
+      "steps": [
+        { "t": "Über das Haushaltsscheckverfahren anmelden", "d": "Die Minijob-Zentrale zieht Abgaben ein und schickt Ihnen am Jahresende eine Bescheinigung." },
+        { "t": "Bescheinigung eintragen", "d": "Lohn und Abgaben zusammen sind die Kosten." }
+      ],
+      "watch": [
+        "Schwarzarbeit bringt keinen Steuervorteil und ist für beide Seiten riskant."
+      ]
+    },
+    {
+      "slug": "energetische-sanierung",
+      "name": "Energetische Sanierung: 20 % über drei Jahre",
+      "summary": "Für Dämmung, neue Fenster oder Heizung im selbst bewohnten Haus, das älter als 10 Jahre ist, gibt es 20 % der Kosten über drei Jahre, höchstens 40.000 €.",
+      "topic": "haus",
+      "kind": "Direkt von der Steuer",
+      "value": { "type": "credit", "amount": 40000, "on": "auf 200.000 € Kosten, verteilt auf 3 Jahre" },
+      "deadline": "2026-12-31",
+      "for": ["eigentum"],
+      "law": "§ 35c EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__35c.html",
+      "source": "https://www.lfst.bayern.de/steuerinfos/weitere-themen/energetische-gebaeudesanierung-35c-estg",
+      "source_label": "Bayerisches Landesamt für Steuern",
+      "where": "Anlage Energetische Maßnahmen, drei Jahre hintereinander.",
+      "steps": [
+        { "t": "Fachbetrieb beauftragen", "d": "Die Arbeiten muss ein Fachunternehmen ausführen und mit amtlichem Muster bescheinigen." },
+        { "t": "Zwischen Zuschuss und Steuer wählen", "d": "Für dieselbe Maßnahme gibt es entweder die BEG-Förderung oder den Steuerbonus, nicht beides." },
+        { "t": "Verteilung beachten", "d": "Im Jahr des Abschlusses und im nächsten je 7 %, im dritten Jahr 6 %. Sie brauchen dafür genug Einkommensteuer." }
+      ],
+      "watch": [
+        "Laut dem vom Bundestag beschlossenen Jahressteuergesetz 2026 sollen ab 2027 nur noch 15 % und höchstens 30.000 € gelten. Der genaue Stichtag steht im endgültigen Gesetz.",
+        "Wer kaum Einkommensteuer zahlt, etwa als Rentner, kann den Bonus nicht voll nutzen. Dann ist der Zuschuss oft besser."
+      ]
+    },
+    {
+      "slug": "photovoltaik-steuerfrei",
+      "name": "Photovoltaik bis 30 kWp steuerfrei",
+      "summary": "Einnahmen aus einer Solaranlage auf dem Eigenheim mit bis zu 30 kWp sind einkommensteuerfrei. Beim Kauf fällt 0 % Umsatzsteuer an.",
+      "topic": "haus",
+      "kind": "Steuerfrei",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["eigentum"],
+      "law": "§ 3 Nr. 72 EStG, § 12 Abs. 3 UStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__3.html",
+      "source": "https://www.gesetze-im-internet.de/ustg_1980/__12.html",
+      "source_label": "UStG",
+      "where": "Nicht in die Steuererklärung eintragen.",
+      "steps": [
+        { "t": "Größe prüfen", "d": "Bis 30 kWp je Wohn- oder Gewerbeeinheit, insgesamt höchstens 100 kWp pro Person." },
+        { "t": "Anlage anmelden", "d": "Im Marktstammdatenregister bei der Bundesnetzagentur." }
+      ],
+      "watch": [
+        "Ein Batteriespeicher gehört dazu und ist beim Kauf auch mit 0 % Umsatzsteuer möglich."
+      ]
+    },
+    {
+      "slug": "immobilie-steuerfrei-verkaufen",
+      "name": "Haus oder Wohnung steuerfrei verkaufen",
+      "summary": "Der Gewinn aus dem Verkauf ist steuerfrei, wenn Sie die Immobilie länger als zehn Jahre besitzen oder im Verkaufsjahr und den zwei Jahren davor selbst bewohnt haben.",
+      "topic": "haus",
+      "kind": "Steuerfrei",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["eigentum"],
+      "law": "§ 23 Abs. 1 Satz 1 Nr. 1 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__23.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__23.html",
+      "source_label": "EStG",
+      "where": "Nur bei steuerpflichtigem Verkauf: Anlage SO.",
+      "steps": [
+        { "t": "Daten der Notarverträge vergleichen", "d": "Die zehn Jahre laufen vom Kaufvertrag bis zum Verkaufsvertrag, nicht ab Einzug." },
+        { "t": "Eigennutzung belegen", "d": "Bei Selbstnutzung reicht es, im Verkaufsjahr und in den zwei Kalenderjahren davor dort gewohnt zu haben, nicht drei volle Jahre." },
+        { "t": "Bei geerbten Häusern", "d": "Es zählt das Kaufdatum des Erblassers." }
+      ],
+      "watch": [
+        "Wer drei oder mehr Objekte in fünf Jahren verkauft, kann als gewerblicher Händler gelten.",
+        "Vermietete Wohnungen vor Ablauf der zehn Jahre zu verkaufen, kostet Steuer auf den Gewinn."
+      ]
+    },
+    {
+      "slug": "guenstig-an-angehoerige-vermieten",
+      "name": "Günstig an Kinder oder Eltern vermieten",
+      "summary": "Wer mindestens 66 % der ortsüblichen Miete verlangt, kann alle Werbungskosten voll absetzen. So lässt sich einer Familie helfen, ohne Steuervorteile zu verlieren.",
+      "topic": "haus",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["eigentum"],
+      "law": "§ 21 Abs. 2 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__21.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__21.html",
+      "source_label": "EStG",
+      "where": "Anlage V.",
+      "steps": [
+        { "t": "Ortsübliche Miete ermitteln", "d": "Mietspiegel der Gemeinde, inklusive umlagefähiger Nebenkosten." },
+        { "t": "Schriftlichen Mietvertrag schließen", "d": "Wie unter Fremden: Miete per Überweisung, Nebenkostenabrechnung." }
+      ],
+      "watch": [
+        "Zwischen 50 und 66 % prüft das Finanzamt, ob auf Dauer ein Überschuss entsteht. Unter 50 % werden die Kosten gekürzt."
+      ]
+    },
+    {
+      "slug": "schenken-alle-zehn-jahre",
+      "name": "Alle zehn Jahre steuerfrei schenken",
+      "summary": "Kinder können alle zehn Jahre 400.000 € von jedem Elternteil steuerfrei bekommen, Ehepartner 500.000 €, Enkel 200.000 €. Wer früh anfängt, nutzt die Freibeträge mehrfach.",
+      "topic": "erben",
+      "kind": "Erbschaft- und Schenkungsteuer",
+      "value": { "type": "allowance", "amount": 400000, "on": "je Kind und Elternteil alle 10 Jahre" },
+      "deadline": null,
+      "for": ["erben"],
+      "law": "§ 14, § 16 ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__16.html",
+      "source": "https://www.gesetze-im-internet.de/erbstg_1974/__14.html",
+      "source_label": "ErbStG",
+      "where": "Schenkungen innerhalb von drei Monaten dem Finanzamt anzeigen.",
+      "steps": [
+        { "t": "Vermögen und Zeitplan überschlagen", "d": "Ein Vermögen über den Freibeträgen lässt sich über 20 oder 30 Jahre in mehreren Schritten weitergeben." },
+        { "t": "Schenkung dokumentieren", "d": "Schenkungsvertrag, bei Immobilien notariell. Datum ist wichtig für die Zehnjahresfrist." },
+        { "t": "Dem Finanzamt anzeigen", "d": "Auch steuerfreie Schenkungen müssen gemeldet werden. Bei notariellen Verträgen erledigt das der Notar." }
+      ],
+      "watch": [
+        "Schenkungen in den letzten zehn Jahren vor dem Tod werden zum Erbe dazugerechnet, soweit sie die Freibeträge schon genutzt haben.",
+        "Wer verschenkt, sollte selbst genug zum Leben behalten. Bei Verarmung kann eine Schenkung zurückgefordert werden."
+      ]
+    },
+    {
+      "slug": "familienheim-an-ehepartner-schenken",
+      "name": "Familienheim zu Lebzeiten an Ehepartner schenken",
+      "summary": "Das selbst bewohnte Haus oder die Wohnung an den Ehepartner zu verschenken, ist unbegrenzt steuerfrei, ohne Wohnpflicht danach. Der Freibetrag von 500.000 € bleibt unberührt.",
+      "topic": "erben",
+      "kind": "Erbschaft- und Schenkungsteuer",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["erben", "eigentum"],
+      "law": "§ 13 Abs. 1 Nr. 4a ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html",
+      "source": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html",
+      "source_label": "ErbStG",
+      "where": "Schenkungsteuererklärung beim Finanzamt.",
+      "steps": [
+        { "t": "Selbstnutzung prüfen", "d": "Das Haus muss bei der Schenkung der Mittelpunkt des Familienlebens sein, eine Ferienwohnung reicht nicht." },
+        { "t": "Notariell übertragen", "d": "Der Notar meldet die Schenkung." }
+      ],
+      "watch": [
+        "Gilt nur für Ehepartner und eingetragene Lebenspartner.",
+        "Eine Scheidung später macht die Schenkung nicht rückgängig."
+      ]
+    },
+    {
+      "slug": "familienheim-erben",
+      "name": "Familienheim steuerfrei erben",
+      "summary": "Ehepartner erben das Familienheim steuerfrei, Kinder bis 200 m² Wohnfläche. Wer erbt, muss zügig einziehen und zehn Jahre selbst dort wohnen.",
+      "topic": "erben",
+      "kind": "Erbschaft- und Schenkungsteuer",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["erben", "eigentum"],
+      "law": "§ 13 Abs. 1 Nr. 4b und 4c ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html",
+      "source": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html",
+      "source_label": "ErbStG",
+      "where": "Erbschaftsteuererklärung.",
+      "steps": [
+        { "t": "Selbst einziehen", "d": "In der Regel innerhalb von sechs Monaten nach dem Erbfall. Längere Verzögerung muss gut begründet sein." },
+        { "t": "Zehn Jahre wohnen bleiben", "d": "Wer früher auszieht, verkauft oder vermietet, verliert die Befreiung rückwirkend, außer aus zwingenden Gründen wie Pflegebedürftigkeit." },
+        { "t": "Bei Kindern die Fläche prüfen", "d": "Was über 200 m² liegt, wird anteilig besteuert, soweit die Freibeträge nicht reichen." }
+      ],
+      "watch": [
+        "Der Erblasser muss selbst dort gewohnt haben oder aus zwingenden Gründen, etwa wegen Pflege, ausgezogen sein."
+      ]
+    },
+    {
+      "slug": "pflegefreibetrag-erbschaft",
+      "name": "Pflegefreibetrag beim Erben: bis 20.000 €",
+      "summary": "Wer den Verstorbenen unentgeltlich oder gegen zu wenig Geld gepflegt hat, bekommt zusätzlich zum normalen Freibetrag bis 20.000 € steuerfrei. Das gilt auch für Kinder, die ihre Eltern gepflegt haben.",
+      "topic": "erben",
+      "kind": "Erbschaft- und Schenkungsteuer",
+      "value": { "type": "allowance", "amount": 20000, "on": "zusätzlicher Freibetrag" },
+      "deadline": null,
+      "for": ["erben", "pflege"],
+      "law": "§ 13 Abs. 1 Nr. 9 ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html",
+      "source": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html",
+      "source_label": "ErbStG",
+      "where": "Erbschaftsteuererklärung, mit Nachweisen zur Pflege.",
+      "steps": [
+        { "t": "Pflege dokumentieren", "d": "Pflegegrad-Bescheid, Pflegetagebuch, Zeugen. Die Höhe richtet sich nach dem Wert der Pflege." },
+        { "t": "In der Erklärung beantragen", "d": "Der Freibetrag kommt nicht automatisch." }
+      ],
+      "watch": [
+        "Nur sinnvoll, wenn das Erbe den persönlichen Freibetrag übersteigt."
+      ]
+    },
+    {
+      "slug": "versorgungsfreibetrag-ehepartner",
+      "name": "Versorgungsfreibetrag für Witwen und Witwer: 256.000 €",
+      "summary": "Ehepartner bekommen beim Erben zusätzlich zu 500.000 € noch 256.000 €. Er wird um den Wert steuerfreier Hinterbliebenenrenten gekürzt.",
+      "topic": "erben",
+      "kind": "Erbschaft- und Schenkungsteuer",
+      "value": { "type": "allowance", "amount": 256000, "on": "zusätzlicher Freibetrag" },
+      "deadline": null,
+      "for": ["erben"],
+      "law": "§ 17 ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__17.html",
+      "source": "https://www.gesetze-im-internet.de/erbstg_1974/__17.html",
+      "source_label": "ErbStG",
+      "where": "Erbschaftsteuererklärung.",
+      "steps": [
+        { "t": "Hinterbliebenenbezüge auflisten", "d": "Witwenrente der Rentenversicherung und Beamtenversorgung kürzen den Betrag mit ihrem Kapitalwert." },
+        { "t": "Freibeträge zusammenrechnen", "d": "Freibetrag, Versorgungsfreibetrag und Familienheim zusammen machen Erbschaften unter Ehepartnern oft steuerfrei." }
+      ],
+      "watch": [
+        "Gilt nur beim Erben, nicht bei Schenkungen zu Lebzeiten."
+      ]
+    },
+    {
+      "slug": "niessbrauch-bei-schenkung",
+      "name": "Haus mit Nießbrauch an Kinder übertragen",
+      "summary": "Wer ein Haus verschenkt und sich das Wohnrecht oder den Nießbrauch vorbehält, senkt den steuerpflichtigen Wert um den Wert dieses Rechts. Die Zehnjahresfrist beginnt trotzdem.",
+      "topic": "erben",
+      "kind": "Erbschaft- und Schenkungsteuer",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["erben", "eigentum"],
+      "law": "§ 10 Abs. 1, Abs. 6 ErbStG, § 14 BewG",
+      "law_url": "https://www.gesetze-im-internet.de/bewg/__14.html",
+      "source": "https://www.gesetze-im-internet.de/bewg/__14.html",
+      "source_label": "BewG",
+      "where": "Schenkungsteuererklärung, notarieller Vertrag.",
+      "steps": [
+        { "t": "Wert des Nießbrauchs ermitteln", "d": "Jahresmiete mal Vervielfältiger nach Lebensalter, laut BMF-Tabelle zum Bewertungsgesetz. Je jünger, desto höher." },
+        { "t": "Notar und Steuerberater einbinden", "d": "Rückforderungsrechte, Pflege und Kosten für Reparaturen sollten im Vertrag geregelt sein." }
+      ],
+      "watch": [
+        "Beim Nießbrauch läuft die Zehnjahresfrist für Pflichtteilsansprüche erst ab Ende des Nießbrauchs. Für die Schenkungsteuer beginnt sie mit der Schenkung."
+      ]
+    },
+    {
+      "slug": "erbfallkostenpauschale",
+      "name": "15.000 € Pauschale für Bestattung und Nachlass",
+      "summary": "Für Beerdigung, Grabmal und Nachlassabwicklung ziehen Erben ohne Belege 15.000 € vom Erbe ab. Mit Belegen auch mehr.",
+      "topic": "erben",
+      "kind": "Erbschaft- und Schenkungsteuer",
+      "value": { "type": "allowance", "amount": 15000, "on": "Abzug vom Erbe ohne Belege" },
+      "deadline": null,
+      "for": ["erben"],
+      "law": "§ 10 Abs. 5 Nr. 3 ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__10.html",
+      "source": "https://www.bundesfinanzhof.de/de/presse/pressemeldungen/detail/volle-erbfallkostenpauschale-fuer-den-vermaechtnisnehmer/",
+      "source_label": "Bundesfinanzhof",
+      "where": "Erbschaftsteuererklärung.",
+      "steps": [
+        { "t": "Pauschale oder Belege", "d": "Liegen die tatsächlichen Kosten über 15.000 €, alle Rechnungen einreichen." },
+        { "t": "Grabpflege einrechnen", "d": "Auch die Kosten der Grabpflege zählen zu den Nachlassverbindlichkeiten." }
+      ],
+      "watch": [
+        "Die Pauschale gibt es einmal pro Erbfall. Mehrere Erben teilen sie.",
+        "Bestattungskosten können als außergewöhnliche Belastung in der Einkommensteuer zählen, wenn das Erbe nicht reicht."
+      ]
+    },
+    {
+      "slug": "sparerpauschbetrag",
+      "name": "Sparerpauschbetrag und Freistellungsauftrag",
+      "summary": "1.000 € Zinsen, Dividenden und Kursgewinne im Jahr sind steuerfrei, für Ehepaare 2.000 €. Ohne Freistellungsauftrag zieht die Bank trotzdem Steuer ab.",
+      "topic": "geld",
+      "kind": "Steuerfrei",
+      "value": { "type": "capital", "amount": 1000, "on": "auf 1.000 € Kapitalerträge" },
+      "deadline": null,
+      "for": ["sparer", "rente"],
+      "law": "§ 20 Abs. 9, § 44a EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__20.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__20.html",
+      "source_label": "EStG",
+      "where": "Beim Freistellungsauftrag an die Bank. Zu viel gezahlte Steuer holen Sie mit Anlage KAP zurück.",
+      "steps": [
+        { "t": "Freistellungsaufträge prüfen", "d": "Im Onlinebanking jeder Bank. Zusammen dürfen sie 1.000 € bzw. 2.000 € nicht übersteigen." },
+        { "t": "Nach Erträgen verteilen", "d": "Wo hohe Zinsen erwartet werden, den größeren Teil hinterlegen. Das lässt sich jederzeit ändern." },
+        { "t": "Ehepaare: gemeinsamen Auftrag erteilen", "d": "Dann nutzt der eine den Rest des anderen mit." }
+      ],
+      "watch": [
+        "Fehlt die Steuer-ID bei der Bank, wird der Freistellungsauftrag ungültig."
+      ]
+    },
+    {
+      "slug": "nv-bescheinigung",
+      "name": "NV-Bescheinigung: gar keine Steuer auf Zinsen",
+      "summary": "Liegt Ihr Einkommen unter dem Grundfreibetrag, stellt das Finanzamt eine Nichtveranlagungs-Bescheinigung aus. Dann zieht die Bank auf keinen Zins Steuer ab, auch über 1.000 €.",
+      "topic": "geld",
+      "kind": "Steuerfrei",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["sparer", "rente"],
+      "law": "§ 44a Abs. 2 Nr. 2 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__44a.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__44a.html",
+      "source_label": "EStG",
+      "where": "Antrag beim Finanzamt (Formular NV 1 A), Bescheinigung an die Bank geben.",
+      "steps": [
+        { "t": "Einkommen überschlagen", "d": "Steuerpflichtiger Teil der Rente plus andere Einkünfte, minus Abzüge. Unter 12.348 € (Ehepaare 24.696 €) kommt die NV-Bescheinigung infrage." },
+        { "t": "Beim Finanzamt beantragen", "d": "Sie gilt bis zu drei Jahre." }
+      ],
+      "watch": [
+        "Ändert sich das Einkommen, etwa durch eine Erbschaft oder Rentenerhöhung, müssen Sie das Finanzamt informieren."
+      ]
+    },
+    {
+      "slug": "guenstigerpruefung",
+      "name": "Günstigerprüfung: Zinsen zum niedrigeren Steuersatz",
+      "summary": "Liegt Ihr persönlicher Steuersatz unter 25 %, was bei vielen Rentnern so ist, holt die Günstigerprüfung einen Teil der Abgeltungsteuer zurück.",
+      "topic": "geld",
+      "kind": "Niedrigerer Steuersatz",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["sparer", "rente"],
+      "law": "§ 32d Abs. 6 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__32d.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__32d.html",
+      "source_label": "EStG",
+      "where": "Anlage KAP, Antrag auf Günstigerprüfung ankreuzen.",
+      "steps": [
+        { "t": "Jahressteuerbescheinigung der Bank holen", "d": "Sie zeigt, wie viel Abgeltungsteuer einbehalten wurde." },
+        { "t": "Antrag ankreuzen", "d": "Das Finanzamt rechnet selbst, was günstiger ist. Schlechter stellen kann es Sie nicht." }
+      ],
+      "watch": [
+        "Ist das Ergebnis nicht günstiger, bleibt es bei der Abgeltungsteuer."
+      ]
+    },
+    {
+      "slug": "verlustbescheinigung",
+      "name": "Verlustbescheinigung bis 15. Dezember beantragen",
+      "summary": "Haben Sie bei einer Bank Verluste und bei einer anderen Gewinne, verrechnet sie das Finanzamt nur mit Verlustbescheinigung. Die Bank muss den Antrag bis 15. Dezember haben.",
+      "topic": "geld",
+      "kind": "Frist",
+      "value": { "type": "none" },
+      "deadline": "2026-12-15",
+      "for": ["sparer"],
+      "law": "§ 43a Abs. 3 Satz 4 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__43a.html",
+      "source": "https://www.gesetze-im-internet.de/estg/__43a.html",
+      "source_label": "EStG",
+      "where": "Antrag an die Bank mit den Verlusten. Die Bescheinigung kommt zur Anlage KAP.",
+      "steps": [
+        { "t": "Depots vergleichen", "d": "Verluste bei Bank A, Gewinne bei Bank B: Dann lohnt sich die Bescheinigung." },
+        { "t": "Antrag bis 15. Dezember stellen", "d": "Meist online oder per formlosem Schreiben. Danach trägt die Bank den Verlust ins nächste Jahr vor." }
+      ],
+      "watch": [
+        "Aktienverluste lassen sich nur mit Aktiengewinnen verrechnen."
+      ]
+    },
+    {
+      "slug": "spenden",
+      "name": "Spenden bis 31. Dezember absetzen",
+      "summary": "Spenden an gemeinnützige Organisationen sind bis 20 % der Einkünfte absetzbar. Bis 300 € reicht der Kontoauszug als Nachweis.",
+      "topic": "fristen",
+      "kind": "Abzug vom Einkommen",
+      "value": { "type": "none" },
+      "deadline": "2026-12-31",
+      "for": ["beruf", "rente"],
+      "law": "§ 10b EStG, § 50 Abs. 4 EStDV",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__10b.html",
+      "source": "https://www.gesetze-im-internet.de/estdv_1955/__50.html",
+      "source_label": "EStDV",
+      "where": "Anlage Sonderausgaben.",
+      "steps": [
+        { "t": "Empfänger prüfen", "d": "Die Organisation muss als gemeinnützig anerkannt sein. Das steht auf der Zuwendungsbestätigung." },
+        { "t": "Bis 31. Dezember überweisen", "d": "Es zählt der Abfluss vom Konto in 2026." },
+        { "t": "Ab 300 € Bestätigung anfordern", "d": "Viele Organisationen schicken sie im Januar automatisch." }
+      ],
+      "watch": [
+        "Spenden an politische Parteien: 50 % gehen direkt von der Steuer ab, bis 825 € (Ehepaare 1.650 €)."
+      ]
+    },
+    {
+      "slug": "einspruch-gegen-steuerbescheid",
+      "name": "Einspruch gegen den Steuerbescheid: ein Monat Zeit",
+      "summary": "Ist im Bescheid etwas falsch oder fehlt etwas, haben Sie einen Monat Zeit für einen Einspruch. Er ist kostenlos und kann formlos sein.",
+      "topic": "fristen",
+      "kind": "Frist",
+      "value": { "type": "none" },
+      "deadline": null,
+      "for": ["beruf", "rente"],
+      "law": "§ 347, § 355 AO",
+      "law_url": "https://www.gesetze-im-internet.de/ao_1977/__355.html",
+      "source": "https://www.gesetze-im-internet.de/ao_1977/__355.html",
+      "source_label": "Abgabenordnung",
+      "where": "Über ELSTER oder per Brief an das Finanzamt.",
+      "steps": [
+        { "t": "Bescheid mit der Erklärung vergleichen", "d": "Die Erläuterungen am Ende des Bescheids zeigen, wo das Finanzamt abgewichen ist." },
+        { "t": "Innerhalb eines Monats widersprechen", "d": "Die Frist beginnt mit dem Tag der Bekanntgabe, laut Gesetz der vierte Tag nach Absendung." },
+        { "t": "Vergessene Belege nachreichen", "d": "Auch neue Ausgaben, die Sie vergessen hatten, können Sie im Einspruch ergänzen." }
+      ],
+      "watch": [
+        "Im Einspruch prüft das Finanzamt alles neu, es kann auch schlechter werden. Es muss Sie aber vorher warnen, dann können Sie zurücknehmen."
+      ]
+    }
+  ]
+}

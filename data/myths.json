@@ -1,0 +1,64 @@
+{
+  "myths": [
+    {
+      "claim": "Rentner zahlen keine Steuern und müssen keine Steuererklärung abgeben",
+      "truth": "Liegt das zu versteuernde Einkommen über dem Grundfreibetrag von 12.348 € (2026), ist eine Steuererklärung Pflicht. Durch Rentenerhöhungen trifft das jedes Jahr mehr Rentner.",
+      "law": "§ 25 Abs. 3, § 46 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__25.html"
+    },
+    {
+      "claim": "Rentenerhöhungen werden nur zum Teil besteuert",
+      "truth": "Der steuerfreie Teil der Rente ist ein fester Euro-Betrag. Jede spätere Erhöhung ist voll steuerpflichtig.",
+      "law": "§ 22 Nr. 1 Satz 3 Buchst. a Doppelbuchst. aa EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__22.html"
+    },
+    {
+      "claim": "Mit der Aktivrente sind auch Minijob und Selbstständigkeit im Rentenalter steuerfrei",
+      "truth": "Die Aktivrente gilt nur für sozialversicherungspflichtig Angestellte nach der Regelaltersgrenze. Selbstständige, Freiberufler, Beamte und Minijobber sind ausgeschlossen.",
+      "law": "§ 3 Nr. 21 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__3.html"
+    },
+    {
+      "claim": "Eine Schenkung kurz vor dem Tod spart Erbschaftsteuer",
+      "truth": "Alles, was dieselbe Person in zehn Jahren gibt, wird zusammengerechnet. Eine späte Schenkung verbraucht denselben Freibetrag wie das Erbe.",
+      "law": "§ 14 ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__14.html"
+    },
+    {
+      "claim": "Das geerbte Elternhaus ist immer steuerfrei",
+      "truth": "Steuerfrei ist es für Kinder nur bis 200 m² und nur, wenn sie zügig selbst einziehen und zehn Jahre dort wohnen. Sonst gelten die normalen Freibeträge.",
+      "law": "§ 13 Abs. 1 Nr. 4c ErbStG",
+      "law_url": "https://www.gesetze-im-internet.de/erbstg_1974/__13.html"
+    },
+    {
+      "claim": "Die Haushaltshilfe kann man auch bar bezahlen",
+      "truth": "Für die 20 % Steuerermäßigung muss der Betrag auf das Konto des Dienstleisters überwiesen werden. Barzahlungen zählen nicht.",
+      "law": "§ 35a Abs. 5 Satz 3 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__35a.html"
+    },
+    {
+      "claim": "Pflegegeld, das ich von meiner Mutter bekomme, muss ich versteuern",
+      "truth": "Weitergegebenes Pflegegeld ist für pflegende Angehörige steuerfrei.",
+      "law": "§ 3 Nr. 36 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__3.html"
+    },
+    {
+      "claim": "Die ganze Rechnung des Steuerberaters ist absetzbar",
+      "truth": "Absetzbar ist nur der Teil, der auf Werbungskosten oder Betriebsausgaben entfällt, etwa Anlage N oder Anlage V. Der private Teil zählt seit 2006 nicht mehr.",
+      "law": "§ 9, § 12 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__12.html"
+    },
+    {
+      "claim": "Der Teilverkauf des Hauses ist ein Steuertrick für die Rente",
+      "truth": "Ein Teilverkauf bringt keinen eigenen Steuervorteil. Der Verkauf eines selbst bewohnten Hauses ist ohnehin steuerfrei; dafür zahlen Sie dauerhaft ein Nutzungsentgelt und Gebühren.",
+      "law": "§ 23 Abs. 1 Satz 1 Nr. 1 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__23.html"
+    },
+    {
+      "claim": "Wer ins Heim zieht, kann die ganzen Heimkosten absetzen",
+      "truth": "Das Finanzamt zieht eine Haushaltsersparnis ab, 2026 bis 12.348 €, dazu die zumutbare Belastung und alle Leistungen der Pflegekasse.",
+      "law": "§ 33 EStG",
+      "law_url": "https://www.gesetze-im-internet.de/estg/__33.html"
+    }
+  ]
+}

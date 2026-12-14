@@ -1,0 +1,23 @@
+{
+  "topics": [
+    { "id": "rente", "label": "Rente und Ruhestand" },
+    { "id": "arbeit", "label": "Arbeiten bis zur Rente und danach" },
+    { "id": "vorsorge", "label": "Für die Rente vorsorgen" },
+    { "id": "pflege", "label": "Pflege und Angehörige" },
+    { "id": "gesundheit", "label": "Gesundheit und Behinderung" },
+    { "id": "haushalt", "label": "Hilfe im Haushalt und Handwerker" },
+    { "id": "haus", "label": "Haus und Wohnung" },
+    { "id": "erben", "label": "Erben und Schenken" },
+    { "id": "geld", "label": "Ersparnisse und Kapitalerträge" },
+    { "id": "fristen", "label": "Fristen und Steuerbescheid" }
+  ],
+  "situations": [
+    { "id": "beruf", "label": "Ich arbeite noch" },
+    { "id": "rente", "label": "Ich bin in Rente" },
+    { "id": "pflege", "label": "Ich pflege jemanden" },
+    { "id": "behinderung", "label": "Krankheit oder Behinderung" },
+    { "id": "eigentum", "label": "Ich habe ein Haus oder eine Wohnung" },
+    { "id": "erben", "label": "Vererben, verschenken, geerbt" },
+    { "id": "sparer", "label": "Ich habe Ersparnisse" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "jeder-steuervorteil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Statische Website: jeder Steuervorteil ab 40 (Deutschland, 2026), mit Betrag, Frist und Gesetz.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "check": "node src/build.mjs --check",
+    "serve": "node src/serve.mjs"
+  }
+}
